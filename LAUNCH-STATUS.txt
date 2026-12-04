@@ -1,0 +1,12 @@
+Meridian — updated 4 December 2026
+Implemented: privacy/cookie/website terms/accessibility pages, consistent footer links, supplied Shenzhen office address, responsive service/sector imagery, reduced-motion-aware globe with pause, keyboard navigation, no tracking, staging noindex, favicon/touch icon and proposed Apache security headers.
+Likely host: xneelo, unconfirmed. No deployment or live header verification.
+Enquiry form still downloads locally; no live personal-data submission.
+Pending: registered legal entity, privacy contact, receiving inbox, final domain, confirmed host and access, retention periods, cross-border data arrangements, service terms, dates and prices.
+Before live collection: server validation, rate limiting, spam protection, secure private mail configuration, failure handling, actual inbox receipt and reply tests.
+Before indexing: final-domain canonical URLs, sitemap, sharing image URLs, verified structured data, remove all staging noindex directives including Apache header.
+Privacy and terms are review drafts, not legal certification. Review against actual practices.
+Reference consulted: https://inforegulator.org.za/privacy-notice/
+HTTPS redirect/HSTS, backups, log retention and 404 routing require verification on the confirmed host.
+No consent banner is needed for this no-cookie/no-analytics implementation; add real opt-in controls if optional tracking is introduced.
+Source originals and prompts: images/.

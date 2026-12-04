@@ -1,0 +1,54 @@
+MERIDIAN LINK TRADE — FIRST REVIEW
+Prepared 4 December 2026
+
+OPEN THE WEBSITE
+Open index.html in a browser. All fonts, illustrations and scripts are local.
+The temporary preview address is http://127.0.0.1:4178/ while its server is running.
+No public deployment has been made.
+
+INCLUDED
+Home, Our approach / five service stages, Explore / mission interests, dynamic enquiry, preview privacy and 404 pages.
+Interactive journey tabs, three audience routes, conditional enquiry fields, mobile menu and scroll-aware header.
+Original proposed logo family and five service icons in brand/ as editable SVGs.
+Four-page brand guide: brand/Meridian-Brand-Direction-V01.pdf; editable HTML source alongside it.
+Montserrat font files and license in assets/fonts/.
+Screenshots and local check results in review/.
+
+REVIEW STATUS
+The visual identity is a proposed first direction, not an approved final brand.
+No native Figma document or final EPS print exports have been created in this review.
+The SVG wordmark retains editable text; outline approved lettering for final print distribution.
+Abstract sector artwork is intentional, not a claim to show client facilities or partners.
+Office cities and service descriptions come from the supplied brief; client should confirm final public wording.
+
+ENQUIRIES
+The form downloads a text brief to the visitor's device. It does not send, retain or submit it.
+A prominent preview notice and honest confirmation explain this behaviour.
+Configure an actual receiving inbox and suitable host-side delivery before publishing.
+
+LOCAL CHECKS
+All six website pages checked at widths 360, 390, 768, 1440 and 1920.
+No horizontal overflow, missing images or JavaScript errors in those checks.
+Internal links/fragments, one H1 per page, keyboard tabs, mobile menu / Escape, scroll-hide / reveal header checked.
+Mission query parameters and conditional field enable/disable behaviour checked.
+A sample brief download was verified; this is not a test of email delivery.
+Desktop/mobile screenshots reviewed. Four-page PDF rendered and visually inspected.
+These are local Chromium checks, not live hosting verification or a full accessibility audit.
+
+BEFORE LAUNCH
+1. Approve identity, layout and copy; confirm name/trademark suitability.
+2. Supply exact legal entity, privacy contact, office/contact details, domain and receiving inbox.
+3. Confirm mission dates, hosts, itinerary details, fees and booking process; present no unconfirmed dates as bookable.
+4. Configure server-side validation, rate limiting/spam prevention and safe email delivery. Test actual receipt, reply-to and failure states.
+5. Confirm data handling, hosting region, access-log retention and enquiry retention. Replace preview privacy notice accordingly.
+6. Keep noindex and robots Disallow during staging. At approved launch, remove those staging restrictions and add final-domain canonical URLs, sitemap, social share image and verified business structured data where appropriate.
+7. Configure HTTPS, security headers, custom 404 routing, caching and backup process for the chosen host.
+8. Verify keyboard/focus, contrast, zoom, mobile Safari and Android Chrome, content wrapping and real device layouts.
+9. Test live links, mobile navigation, forms, email receipt, privacy controls and search indexing settings on the actual domain.
+10. There are no analytics, embedded maps, third-party font requests or marketing cookies in this version. Add consent controls only if later integrations require them.
+
+EDITING
+Website layout: assets/style.css
+Interactions: assets/site.js
+Content: each HTML page
+Brand assets and guide: brand/

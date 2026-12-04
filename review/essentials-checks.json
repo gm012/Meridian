@@ -1,0 +1,10 @@
+{
+  "globeMoves": true,
+  "pauseWorks": true,
+  "reducedMotionRespected": true,
+  "journeyImages": 5,
+  "serviceImages": 5,
+  "addressAllPages": true,
+  "policyLinksAllPages": true,
+  "scope": "Local Chromium; not live hosting or mail verification"
+}
