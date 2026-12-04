@@ -1,0 +1,10 @@
+{
+  "backToTopHiddenAtTop": true,
+  "showsAfterScroll": true,
+  "keyboardActivation": true,
+  "focusReturnsToMain": true,
+  "reducedMotionInstantReturn": true,
+  "contact320NoOverflow": true,
+  "requiredCues": true,
+  "noJavaScriptFormGuard": true
+}

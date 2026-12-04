@@ -10,3 +10,9 @@ Reference consulted: https://inforegulator.org.za/privacy-notice/
 HTTPS redirect/HSTS, backups, log retention and 404 routing require verification on the confirmed host.
 No consent banner is needed for this no-cookie/no-analytics implementation; add real opt-in controls if optional tracking is introduced.
 Source originals and prompts: images/.
+
+ESSENTIALS AUDIT — 4 DECEMBER 2026
+Fixed: back-to-top on all pages (hidden near top, keyboard accessible, returns focus, reduced-motion aware); required-field cues; form disabled with explicit notice when JavaScript is unavailable; keyboard focus for service panels; mobile footer touch targets; mobile-menu state reset after desktop resize; eager loading of first-page editorial imagery; 1200x630 sharing artwork and social metadata.
+Checks passed: all nine pages at 360/390/768/1440/1920, additional Contact check at 320, local links/images/JS, tab/menu/form download, back-to-top keyboard/focus, reduced motion, no-JS guard. This is not a full independent WCAG audit or live infrastructure test.
+Still pending: final domain for canonical URLs, sitemap, absolute OG image URLs and organisation schema; inbox and hosting for real server delivery, anti-spam and receipt tests; business/privacy contacts, retention and cross-border practices for final notices; live HTTPS, security headers, custom 404 path/asset routing, backups and host logs. Confirm whether installation is at domain root before using the proposed /404.html ErrorDocument.
+Do not upload review/, source PNG originals, generation prompts or authoring files as part of public release. Build a public-only release folder before deployment. Keep noindex in HTML, robots and Apache headers until approved launch.
