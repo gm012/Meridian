@@ -38,7 +38,7 @@ function draw(){
 c.style.backgroundImage='none';draw();c.dataset.ready='true';
 let last=0;
 function tick(now){
- if(reduce.matches||document.hidden||c.closest('.motion-paused,.motion-away'))last=0;
+ if(reduce.matches||document.hidden||c.closest('.motion-away'))last=0;
  else if(!last)last=now;
  else if(now-last>=50){angle=(angle+Math.min(100,now-last)*.005)%360;last=now;draw()}
  requestAnimationFrame(tick)
